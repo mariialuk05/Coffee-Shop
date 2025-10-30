@@ -1,0 +1,139 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BODRIN — Coffee</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">BODR<span>IN</span></div>
+      <nav>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">Our Packs</a></li>
+          <li><a href="#promo">Sale</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn-accent" href="menu.html">Menu Overview</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="section-hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Open an amazing<br><span>taste for you</span><br>in every sip</h1>
+          <p>Our coffee isn’t just a drink — it’s an art. Join a unique culinary journey where every sip meets the perfect flavor.</p>
+          <a href="#menu" class="btn btn-mint">Choose a coffee</a>
+        </div>
+        <div class="hero-visual">
+          <img src="pic.jpeg" alt="Splashing coffee cup" />
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU SHORT -->
+    <section id="menu" class="section section-menu">
+      <div class="container">
+        <div class="cards">
+          <article class="card">
+            <div class="thumb">
+              <img src="latte.jpeg" alt="Latte" />
+            </div>
+            <h3>Latte</h3>
+            <p class="rating">★ 4.9</p>
+            <p class="desc">20% espresso, 40% milk, 40% milk foam.</p>
+            <div class="price-row"><span class="price">€5</span><button class="circle">+</button></div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="matcha.jpeg" alt="Matcha" />
+            </div>
+            <h3>Matcha</h3>
+            <p class="rating">★ 5.0</p>
+            <p class="desc">Ceremonial green tea with milk.</p>
+            <div class="price-row"><span class="price">€3</span><button class="circle">+</button></div>
+          </article>
+
+          <article class="card">
+            <div class="thumb">
+              <img src="americano.jpeg" alt="Americano" />
+            </div>
+            <h3>Americano</h3>
+            <p class="rating">★ 4.7</p>
+            <p class="desc">Smooth espresso with hot water.</p>
+            <div class="price-row"><span class="price">€4</span><button class="circle">+</button></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKS (4 boxes with PNG + hover detail like the mockup) -->
+    <section id="about" class="section section-packs">
+      <div class="container">
+        <h2 class="packs-title">Our Coffee Bean Packs</h2>
+
+        <div class="packs-grid">
+          <!-- Pack 1 -->
+          <article class="pack-card">
+            <div class="pack-img"><img src="beans.jpeg" alt="House Blend Pack"></div>
+            <h4 class="pack-name">House Blend</h4>
+            <p class="pack-sub">250 g • Medium roast</p>
+          </article>
+
+          <!-- Pack 2 -->
+          <article class="pack-card">
+            <div class="pack-img"><img src="beans.jpeg" alt="Caramel Dream Pack"></div>
+            <h4 class="pack-name">Caramel Dream</h4>
+            <p class="pack-sub">250 g • Medium-dark</p>
+          </article>
+
+          <!-- Pack 3 -->
+          <article class="pack-card">
+            <div class="pack-img"><img src="beans.jpeg" alt="Single Origin Ethiopia"></div>
+            <h4 class="pack-name">Ethiopia Single</h4>
+            <p class="pack-sub">250 g • Light roast</p>
+          </article>
+
+          <!-- Pack 4 -->
+          <article class="pack-card">
+            <div class="pack-img"><img src="beans.jpeg" alt="Decaf Pack"></div>
+            <h4 class="pack-name">Gentle Decaf</h4>
+            <p class="pack-sub">250 g • Medium</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEST CTA -->
+    <section id="promo" class="section section-cta">
+      <div class="container cta">
+        <div>
+          <h3>Find out which coffee suits you best</h3>
+        </div>
+        <a class="btn btn-ghost" href="coffee-quiz.html">Join our test</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <p>Read coffee shop news on Instagram</p>
+      <small>*organization status may vary by country</small>
+    </div>
+  </footer>
+</body>
+</html>

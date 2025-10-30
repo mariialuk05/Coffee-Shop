@@ -1,0 +1,63 @@
+:root{
+    --bg:#fff7ef;
+    --accent:#E9972D;
+    --accent-dark:#A0361B;
+    --muted:#6f5a4c;
+    --text:#3b2a22;
+    --shadow:0 12px 30px rgba(39,31,26,.15);
+    --radius:20px;
+  }
+  
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial;
+    color:var(--text);
+    background:var(--bg);
+  }
+  
+  /* Header */
+  .site-header{position:sticky; top:0; background:white; border-bottom:1px solid rgba(0,0,0,.08); z-index:10;}
+  .head-row{display:flex; align-items:center; justify-content:space-between; padding:14px 0;}
+  .logo{font-weight:800; letter-spacing:.12em; font-size:20px;}
+  .logo span{color:var(--accent);}
+  nav a{margin-left:18px; text-decoration:none; color:var(--muted); font-weight:600;}
+  nav a:hover, nav a.active{color:var(--accent-dark);}
+  
+  /* Quiz layout */
+  .container{width:min(800px,92%); margin-inline:auto;}
+  .quiz{padding:60px 0;}
+  .quiz-title{text-align:center; font-size:2rem; margin-bottom:8px;}
+  .quiz-intro{text-align:center; color:var(--muted); margin-bottom:32px;}
+  
+  .quiz-form{display:flex; flex-direction:column; gap:32px;}
+  .question{background:white; padding:22px 26px; border-radius:var(--radius); box-shadow:var(--shadow);}
+  .question h3{margin-top:0; margin-bottom:14px;}
+  .question label{display:block; margin-bottom:10px; font-size:1rem; cursor:pointer;}
+  .question input{margin-right:10px; accent-color:var(--accent);}
+  
+  /* Buttons */
+  .btn{
+    display:inline-block; border-radius:999px; padding:12px 18px; font-weight:700; text-decoration:none; cursor:pointer;
+    transition:all .15s ease; border:none;
+  }
+  .btn-accent{background:linear-gradient(180deg,#ffd3a6,#f3a766); color:#4a2d1a; box-shadow:var(--shadow);}
+  .btn-accent:hover{transform:translateY(-2px); box-shadow:0 14px 32px rgba(0,0,0,.15);}
+  .btn-mint{background:linear-gradient(180deg,#d9f6ef,#94d7c9); color:#0f3d34; box-shadow:var(--shadow);}
+  .btn-mint:hover{transform:translateY(-2px); box-shadow:0 14px 32px rgba(0,0,0,.15);}
+  
+  /* Result */
+  .result-box{
+    margin-top:40px;
+    background:white;
+    border-radius:var(--radius);
+    box-shadow:var(--shadow);
+    padding:26px;
+    text-align:center;
+  }
+  .result-box.hidden{display:none;}
+  .result-box h2{margin-top:0; color:var(--accent-dark);}
+  .result-box p{font-size:1.2rem; font-weight:700; color:var(--text); margin:12px 0 18px;}
+  
+  /* Footer */
+  .site-footer{border-top:1px solid rgba(0,0,0,.1); padding:24px 0; text-align:center; color:var(--muted);}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BODRIN — Coffee Quiz</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="coffee-quiz.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container head-row">
+      <div class="logo">BODR<span>IN</span></div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="coffee-quiz.html" class="active">Quiz</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container quiz">
+    <h1 class="quiz-title">Find Out Which Coffee Fits You Best</h1>
+    <p class="quiz-intro">Answer a few quick questions and discover your perfect coffee match.</p>
+
+    <form id="coffeeQuiz" class="quiz-form">
+      <div class="question">
+        <h3>1. How do you like your coffee strength?</h3>
+        <label><input type="radio" name="strength" value="strong"> Strong and bold</label>
+        <label><input type="radio" name="strength" value="medium"> Medium balanced</label>
+        <label><input type="radio" name="strength" value="mild"> Smooth and mild</label>
+      </div>
+
+      <div class="question">
+        <h3>2. What flavor profile do you enjoy?</h3>
+        <label><input type="radio" name="flavor" value="chocolate"> Chocolate & nutty</label>
+        <label><input type="radio" name="flavor" value="fruity"> Fruity & floral</label>
+        <label><input type="radio" name="flavor" value="caramel"> Sweet & caramelized</label>
+      </div>
+
+      <div class="question">
+        <h3>3. What’s your preferred coffee base?</h3>
+        <label><input type="radio" name="base" value="milk"> With milk</label>
+        <label><input type="radio" name="base" value="black"> Black</label>
+        <label><input type="radio" name="base" value="iced"> Iced</label>
+      </div>
+
+      <button type="button" class="btn btn-accent" onclick="showResult()">See Your Result</button>
+    </form>
+
+    <div id="result" class="result-box hidden">
+      <h2>Your Coffee Match:</h2>
+      <p id="coffeeResult">—</p>
+      <a href="menu.html" class="btn btn-mint">Explore on Menu</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Follow us @bodrin for more coffee inspiration ☕</p>
+    </div>
+  </footer>
+
+  <script>
+    function showResult() {
+      const form = document.getElementById('coffeeQuiz');
+      const result = document.getElementById('coffeeResult');
+      const box = document.getElementById('result');
+
+      const strength = form.strength.value;
+      const flavor = form.flavor.value;
+      const base = form.base.value;
+
+      if (!strength || !flavor || !base) {
+        alert("Please answer all questions!");
+        return;
+      }
+
+      let coffee = "Latte Lover";
+      if (strength === "strong" && base === "black") coffee = "Espresso Enthusiast";
+      else if (base === "milk" && flavor === "caramel") coffee = "Caramel Macchiato Fan";
+      else if (flavor === "fruity") coffee = "Ethiopian Light Roast Explorer";
+      else if (base === "iced") coffee = "Iced Americano Admirer";
+
+      result.textContent = coffee;
+      box.classList.remove("hidden");
+      box.scrollIntoView({behavior: "smooth"});
+    }
+  </script>
+</body>
+</html>
